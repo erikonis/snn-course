@@ -1,0 +1,5 @@
+# The solutions of lecture 1 were run with these versions, Python 3.14, and the CPU version of torch.
+matplotlib==3.11.2
+numpy==2.5.5
+torch==2.16.0
+jupyterlab

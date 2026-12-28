@@ -39,11 +39,19 @@ three lines to complete, followed by a cell that checks the answer.
 4. The same neuron in PyTorch, as a recurrent loop
 5. At home: gradient descent, and a learning rate that is too large
 
+The [solutions](lecture%201/L1_from_ODE_to_first_spike_solutions.ipynb) are stored with their results and plots, so they
+can be read without running them.
+
 ## Prerequisites
 
 Basic Python. The notes of lecture 1 repeat the mathematics: derivatives, exponentials, simple differential equations.
-The notebooks run in Google Colab, for which a free Google account is needed. To run them locally, install `numpy`,
-`matplotlib` and `torch`.
+The notebooks run in Google Colab, for which a free Google account is needed. To run them locally, install the
+packages in [`requirements.txt`](requirements.txt). A processor is sufficient.
+
+```bash
+pip install -r requirements.txt
+jupyter lab
+```
 
 ## Licence and sources
 
