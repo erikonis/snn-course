@@ -3,7 +3,7 @@
 Material for a seminar of nine sessions, given by Erikas Kadiša at the University of Luxembourg. It teaches the
 foundations of spiking neural networks and their use in other fields. The material is published as it is written.
 
-[Project page](https://erikonis.github.io/projects/spiking-seminar/)
+[Project page](https://ekadisa.com/projects/spiking-seminar/)
 
 ![Membrane potential of a neuron that rises to a threshold and is reset, and the resulting spikes](images/lif-neuron.png)
 
