@@ -15,14 +15,14 @@ Each session has an hour of theory, 30 minutes of practice and 30 minutes of dis
 | | Topic | Material |
 |---|---|---|
 | 1 | Introduction and prerequisites: overview, mathematics, machine learning | [Slides](lecture%201/L1_Introduction_and_Prerequisites.pdf), [notes](lecture%201/lecture1_notes.pdf), [notebook](lecture%201/L1_from_ODE_to_first_spike.ipynb), [solutions](lecture%201/L1_from_ODE_to_first_spike_solutions.ipynb) |
-| 2 | Spike dynamics: LIF and other neuron models | |
-| 3 | Synapses, coding and event-based data | |
-| 4 | Training I: an SNN is an RNN (surrogate gradients), monitoring | |
-| 5 | Training II: conversion, local and online learning | |
-| 6 | Architectures: convolutional, recurrent, transformers | |
-| 7 | Neuromorphic hardware and energy | |
-| 8 | Applications (AIoT, robotics, event vision) and when to use SNNs | |
-| 9 | Special topic or capstone project | |
+| 2 | Spike dynamics: LIF and other neuron models | TBA |
+| 3 | Synapses, coding and event-based data | TBA |
+| 4 | Training I: an SNN is an RNN (surrogate gradients), monitoring | TBA |
+| 5 | Training II: conversion, local and online learning | TBA |
+| 6 | Architectures: convolutional, recurrent, transformers | TBA |
+| 7 | Neuromorphic hardware and energy | TBA |
+| 8 | Applications (AIoT, robotics, event vision) and when to use SNNs | TBA |
+| 9 | Special topic or capstone project | TBA |
 
 ## Lecture 1: from an equation to the first spike
 
